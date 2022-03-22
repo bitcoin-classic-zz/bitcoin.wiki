@@ -1,0 +1,1 @@
+[1GwvLW9qJ8uaYjew3cFvPiqxViWhuU1pKT](https://www.w3.org/TR/PNG/#5Chunk-naming-conventions)
