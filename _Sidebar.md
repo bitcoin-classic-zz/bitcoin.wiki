@@ -1,0 +1,1 @@
+[Support to Bitcoin.org:  1GwvLW9qJ8uaYjew3cFvPiqxViWhuU1pKT](https://blockchair.com/search?q=1GwvLW9qJ8uaYjew3cFvPiqxViWhuU1pKT&submitButton=15052000bc)
